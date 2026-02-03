@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500">
+  <defs>
+    <linearGradient id="videoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0f0a"/>
+      <stop offset="50%" style="stop-color:#2d1f1a"/>
+      <stop offset="100%" style="stop-color:#1a0f0a"/>
+    </linearGradient>
+    <pattern id="beans" patternUnits="userSpaceOnUse" width="100" height="100">
+      <ellipse cx="30" cy="30" rx="15" ry="9" fill="#3d2314" opacity="0.3" transform="rotate(-20 30 30)"/>
+      <ellipse cx="70" cy="70" rx="12" ry="7" fill="#2d1f1a" opacity="0.3" transform="rotate(15 70 70)"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="500" fill="url(#videoBg)"/>
+  <rect width="1200" height="500" fill="url(#beans)"/>
+
+  <!-- Coffee plant silhouettes -->
+  <g opacity="0.2">
+    <!-- Left plant -->
+    <path d="M50 500 L60 400 Q40 380 50 350 Q30 340 45 300 Q25 290 40 250 L55 400" fill="#1a0f0a"/>
+    <ellipse cx="40" cy="320" rx="25" ry="40" fill="#2d1f1a" transform="rotate(-30 40 320)"/>
+    <ellipse cx="55" cy="280" rx="20" ry="35" fill="#2d1f1a" transform="rotate(20 55 280)"/>
+    <ellipse cx="35" cy="380" rx="22" ry="38" fill="#2d1f1a" transform="rotate(-15 35 380)"/>
+
+    <!-- Right plant -->
+    <path d="M1150 500 L1140 400 Q1160 380 1150 350 Q1170 340 1155 300 Q1175 290 1160 250 L1145 400" fill="#1a0f0a"/>
+    <ellipse cx="1160" cy="320" rx="25" ry="40" fill="#2d1f1a" transform="rotate(30 1160 320)"/>
+    <ellipse cx="1145" cy="280" rx="20" ry="35" fill="#2d1f1a" transform="rotate(-20 1145 280)"/>
+    <ellipse cx="1165" cy="380" rx="22" ry="38" fill="#2d1f1a" transform="rotate(15 1165 380)"/>
+  </g>
+
+  <!-- Scattered beans -->
+  <g opacity="0.4">
+    <ellipse cx="200" cy="450" rx="18" ry="10" fill="#3d2314" transform="rotate(-25 200 450)"/>
+    <ellipse cx="350" cy="420" rx="15" ry="8" fill="#4d2a1a" transform="rotate(10 350 420)"/>
+    <ellipse cx="500" cy="460" rx="20" ry="11" fill="#3d2314" transform="rotate(-5 500 460)"/>
+    <ellipse cx="700" cy="430" rx="16" ry="9" fill="#4d2a1a" transform="rotate(30 700 430)"/>
+    <ellipse cx="850" cy="455" rx="17" ry="10" fill="#3d2314" transform="rotate(-15 850 455)"/>
+    <ellipse cx="1000" cy="440" rx="19" ry="11" fill="#4d2a1a" transform="rotate(20 1000 440)"/>
+  </g>
+
+  <!-- Warm glow in center -->
+  <ellipse cx="600" cy="250" rx="300" ry="150" fill="#8B4513" opacity="0.1"/>
+</svg>
