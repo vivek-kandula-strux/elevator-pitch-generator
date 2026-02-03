@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400">
+  <defs>
+    <linearGradient id="metalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B8B8B"/>
+      <stop offset="50%" style="stop-color:#5a5a5a"/>
+      <stop offset="100%" style="stop-color:#3a3a3a"/>
+    </linearGradient>
+    <linearGradient id="copperGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#B87333"/>
+      <stop offset="50%" style="stop-color:#8B4513"/>
+      <stop offset="100%" style="stop-color:#5D3A1A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base/Stand -->
+  <rect x="100" y="350" width="100" height="40" rx="5" fill="#3a3a3a"/>
+  <rect x="80" y="380" width="140" height="15" rx="3" fill="#2a2a2a"/>
+
+  <!-- Main body/drum -->
+  <ellipse cx="150" cy="250" rx="80" ry="100" fill="url(#copperGrad)"/>
+  <ellipse cx="150" cy="250" rx="70" ry="90" fill="#5D3A1A" opacity="0.3"/>
+
+  <!-- Drum details -->
+  <line x1="80" y1="200" x2="220" y2="200" stroke="#8B4513" stroke-width="2"/>
+  <line x1="80" y1="250" x2="220" y2="250" stroke="#8B4513" stroke-width="2"/>
+  <line x1="80" y1="300" x2="220" y2="300" stroke="#8B4513" stroke-width="2"/>
+
+  <!-- Hopper on top -->
+  <path d="M120 150 L100 80 L200 80 L180 150" fill="url(#metalGrad)"/>
+  <rect x="100" y="70" width="100" height="15" fill="#5a5a5a"/>
+
+  <!-- Hopper opening -->
+  <ellipse cx="150" cy="80" rx="45" ry="10" fill="#2a2a2a"/>
+
+  <!-- Handle/crank -->
+  <circle cx="230" cy="250" r="15" fill="url(#metalGrad)"/>
+  <line x1="220" y1="250" x2="180" y2="250" stroke="#5a5a5a" stroke-width="8"/>
+  <circle cx="230" cy="250" r="8" fill="#3a3a3a"/>
+
+  <!-- Legs -->
+  <rect x="90" y="340" width="15" height="50" fill="#3a3a3a"/>
+  <rect x="195" y="340" width="15" height="50" fill="#3a3a3a"/>
+
+  <!-- Coffee beans inside (visible) -->
+  <g opacity="0.6">
+    <ellipse cx="130" cy="230" rx="8" ry="5" fill="#2d1f1a" transform="rotate(-15 130 230)"/>
+    <ellipse cx="150" cy="240" rx="7" ry="4" fill="#3d2314" transform="rotate(20 150 240)"/>
+    <ellipse cx="170" cy="225" rx="6" ry="4" fill="#2d1f1a" transform="rotate(-10 170 225)"/>
+    <ellipse cx="140" cy="260" rx="7" ry="5" fill="#3d2314" transform="rotate(5 140 260)"/>
+    <ellipse cx="165" cy="255" rx="8" ry="4" fill="#2d1f1a" transform="rotate(-25 165 255)"/>
+  </g>
+
+  <!-- Shine/highlight -->
+  <ellipse cx="120" cy="200" rx="20" ry="40" fill="#fff" opacity="0.1"/>
+</svg>

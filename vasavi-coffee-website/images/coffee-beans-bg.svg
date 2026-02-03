@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Scattered coffee beans pattern -->
+  <g fill="#3d2314">
+    <!-- Row 1 -->
+    <ellipse cx="50" cy="50" rx="20" ry="12" transform="rotate(-15 50 50)"/>
+    <ellipse cx="150" cy="80" rx="18" ry="10" transform="rotate(20 150 80)"/>
+    <ellipse cx="280" cy="40" rx="22" ry="13" transform="rotate(-10 280 40)"/>
+    <ellipse cx="400" cy="70" rx="19" ry="11" transform="rotate(25 400 70)"/>
+    <ellipse cx="520" cy="30" rx="21" ry="12" transform="rotate(-20 520 30)"/>
+    <ellipse cx="650" cy="60" rx="17" ry="10" transform="rotate(15 650 60)"/>
+    <ellipse cx="750" cy="45" rx="20" ry="11" transform="rotate(-5 750 45)"/>
+
+    <!-- Row 2 -->
+    <ellipse cx="80" cy="150" rx="19" ry="11" transform="rotate(10 80 150)"/>
+    <ellipse cx="200" cy="180" rx="21" ry="12" transform="rotate(-25 200 180)"/>
+    <ellipse cx="350" cy="140" rx="18" ry="10" transform="rotate(30 350 140)"/>
+    <ellipse cx="480" cy="170" rx="22" ry="13" transform="rotate(-15 480 170)"/>
+    <ellipse cx="600" cy="130" rx="17" ry="10" transform="rotate(5 600 130)"/>
+    <ellipse cx="720" cy="160" rx="20" ry="12" transform="rotate(-30 720 160)"/>
+
+    <!-- Row 3 -->
+    <ellipse cx="30" cy="250" rx="18" ry="10" transform="rotate(20 30 250)"/>
+    <ellipse cx="120" cy="280" rx="21" ry="12" transform="rotate(-10 120 280)"/>
+    <ellipse cx="250" cy="240" rx="19" ry="11" transform="rotate(15 250 240)"/>
+    <ellipse cx="380" cy="270" rx="22" ry="13" transform="rotate(-20 380 270)"/>
+    <ellipse cx="510" cy="230" rx="18" ry="10" transform="rotate(25 510 230)"/>
+    <ellipse cx="640" cy="260" rx="20" ry="12" transform="rotate(-5 640 260)"/>
+    <ellipse cx="770" cy="245" rx="17" ry="10" transform="rotate(10 770 245)"/>
+
+    <!-- Row 4 -->
+    <ellipse cx="70" cy="350" rx="20" ry="12" transform="rotate(-25 70 350)"/>
+    <ellipse cx="180" cy="380" rx="18" ry="10" transform="rotate(30 180 380)"/>
+    <ellipse cx="300" cy="340" rx="21" ry="12" transform="rotate(-15 300 340)"/>
+    <ellipse cx="430" cy="370" rx="19" ry="11" transform="rotate(5 430 370)"/>
+    <ellipse cx="560" cy="330" rx="22" ry="13" transform="rotate(-30 560 330)"/>
+    <ellipse cx="680" cy="360" rx="17" ry="10" transform="rotate(20 680 360)"/>
+
+    <!-- Row 5 -->
+    <ellipse cx="40" cy="450" rx="19" ry="11" transform="rotate(15 40 450)"/>
+    <ellipse cx="150" cy="480" rx="22" ry="13" transform="rotate(-10 150 480)"/>
+    <ellipse cx="270" cy="440" rx="18" ry="10" transform="rotate(25 270 440)"/>
+    <ellipse cx="400" cy="470" rx="20" ry="12" transform="rotate(-20 400 470)"/>
+    <ellipse cx="530" cy="430" rx="21" ry="12" transform="rotate(10 530 430)"/>
+    <ellipse cx="660" cy="460" rx="17" ry="10" transform="rotate(-5 660 460)"/>
+    <ellipse cx="780" cy="445" rx="19" ry="11" transform="rotate(30 780 445)"/>
+
+    <!-- Row 6 -->
+    <ellipse cx="90" cy="550" rx="21" ry="12" transform="rotate(-15 90 550)"/>
+    <ellipse cx="220" cy="580" rx="18" ry="10" transform="rotate(20 220 580)"/>
+    <ellipse cx="350" cy="540" rx="20" ry="12" transform="rotate(-25 350 540)"/>
+    <ellipse cx="480" cy="570" rx="22" ry="13" transform="rotate(15 480 570)"/>
+    <ellipse cx="610" cy="530" rx="17" ry="10" transform="rotate(-10 610 530)"/>
+    <ellipse cx="740" cy="560" rx="19" ry="11" transform="rotate(5 740 560)"/>
+  </g>
+
+  <!-- Secondary beans layer (lighter) -->
+  <g fill="#5d3a1a" opacity="0.5">
+    <ellipse cx="100" cy="100" rx="15" ry="9" transform="rotate(12 100 100)"/>
+    <ellipse cx="320" cy="90" rx="14" ry="8" transform="rotate(-18 320 90)"/>
+    <ellipse cx="550" cy="110" rx="16" ry="9" transform="rotate(22 550 110)"/>
+    <ellipse cx="180" cy="320" rx="15" ry="9" transform="rotate(-12 180 320)"/>
+    <ellipse cx="450" cy="300" rx="14" ry="8" transform="rotate(28 450 300)"/>
+    <ellipse cx="700" cy="320" rx="16" ry="9" transform="rotate(-8 700 320)"/>
+    <ellipse cx="250" cy="520" rx="15" ry="9" transform="rotate(18 250 520)"/>
+    <ellipse cx="580" cy="500" rx="14" ry="8" transform="rotate(-22 580 500)"/>
+  </g>
+</svg>

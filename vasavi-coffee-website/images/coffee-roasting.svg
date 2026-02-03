@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400">
+  <defs>
+    <linearGradient id="roastBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a1a"/>
+      <stop offset="100%" style="stop-color:#2d1f1a"/>
+    </linearGradient>
+    <radialGradient id="heatGlow" cx="50%" cy="80%" r="50%">
+      <stop offset="0%" style="stop-color:#ff6b35" stop-opacity="0.6"/>
+      <stop offset="100%" style="stop-color:#ff6b35" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="500" height="400" fill="url(#roastBg)"/>
+
+  <!-- Heat glow -->
+  <ellipse cx="250" cy="350" rx="200" ry="100" fill="url(#heatGlow)"/>
+
+  <!-- Roasting drum -->
+  <ellipse cx="250" cy="200" rx="150" ry="120" fill="#2a5a5a" stroke="#3d7a7a" stroke-width="3"/>
+  <ellipse cx="250" cy="200" rx="130" ry="100" fill="#1a4a4a"/>
+
+  <!-- Rotating coffee beans -->
+  <g>
+    <ellipse cx="200" cy="180" rx="20" ry="12" fill="#3d2314" transform="rotate(-20 200 180)"/>
+    <ellipse cx="250" cy="160" rx="18" ry="10" fill="#5d3a1a" transform="rotate(15 250 160)"/>
+    <ellipse cx="300" cy="175" rx="22" ry="13" fill="#3d2314" transform="rotate(-10 300 175)"/>
+    <ellipse cx="220" cy="220" rx="19" ry="11" fill="#4d2a1a" transform="rotate(25 220 220)"/>
+    <ellipse cx="280" cy="210" rx="21" ry="12" fill="#3d2314" transform="rotate(-5 280 210)"/>
+    <ellipse cx="250" cy="240" rx="17" ry="10" fill="#5d3a1a" transform="rotate(30 250 240)"/>
+    <ellipse cx="180" cy="200" rx="20" ry="11" fill="#4d2a1a" transform="rotate(-15 180 200)"/>
+    <ellipse cx="320" cy="200" rx="18" ry="10" fill="#3d2314" transform="rotate(20 320 200)"/>
+  </g>
+
+  <!-- Drum opening/window -->
+  <ellipse cx="250" cy="200" rx="80" ry="60" fill="none" stroke="#4d8a8a" stroke-width="4"/>
+
+  <!-- Machine frame -->
+  <rect x="80" y="320" width="340" height="20" fill="#3a3a3a"/>
+  <rect x="100" y="340" width="30" height="50" fill="#2a2a2a"/>
+  <rect x="370" y="340" width="30" height="50" fill="#2a2a2a"/>
+
+  <!-- Control panel -->
+  <rect x="380" y="150" width="80" height="120" rx="5" fill="#4a4a4a"/>
+  <circle cx="420" cy="180" r="15" fill="#2a2a2a"/>
+  <circle cx="420" cy="180" r="10" fill="#ff6b35"/>
+  <rect x="395" y="210" width="50" height="20" rx="3" fill="#1a1a1a"/>
+  <text x="420" y="225" fill="#00ff00" font-size="12" text-anchor="middle" font-family="monospace">185°C</text>
+
+  <!-- Steam/smoke -->
+  <g opacity="0.4">
+    <path d="M200 100 Q190 70 210 40" stroke="#888" stroke-width="3" fill="none"/>
+    <path d="M250 90 Q240 50 260 20" stroke="#888" stroke-width="4" fill="none"/>
+    <path d="M300 100 Q310 70 290 40" stroke="#888" stroke-width="3" fill="none"/>
+  </g>
+</svg>

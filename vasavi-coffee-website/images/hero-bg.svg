@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <radialGradient id="heroBgGrad" cx="50%" cy="100%" r="80%">
+      <stop offset="0%" style="stop-color:#3d2314" stop-opacity="0.8"/>
+      <stop offset="100%" style="stop-color:#1a0f0a" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="800" fill="#1a0f0a"/>
+  <rect width="1200" height="800" fill="url(#heroBgGrad)"/>
+
+  <!-- Coffee bean shapes scattered -->
+  <g fill="#2d1f1a" opacity="0.3">
+    <ellipse cx="100" cy="700" rx="40" ry="24" transform="rotate(-20 100 700)"/>
+    <ellipse cx="200" cy="750" rx="35" ry="20" transform="rotate(15 200 750)"/>
+    <ellipse cx="350" cy="720" rx="45" ry="27" transform="rotate(-10 350 720)"/>
+    <ellipse cx="500" cy="760" rx="38" ry="22" transform="rotate(25 500 760)"/>
+    <ellipse cx="650" cy="710" rx="42" ry="25" transform="rotate(-15 650 710)"/>
+    <ellipse cx="800" cy="740" rx="36" ry="21" transform="rotate(20 800 740)"/>
+    <ellipse cx="950" cy="700" rx="44" ry="26" transform="rotate(-5 950 700)"/>
+    <ellipse cx="1100" cy="730" rx="40" ry="24" transform="rotate(10 1100 730)"/>
+  </g>
+
+  <!-- Warm glow effect at bottom -->
+  <ellipse cx="600" cy="800" rx="500" ry="200" fill="#8B4513" opacity="0.1"/>
+</svg>
